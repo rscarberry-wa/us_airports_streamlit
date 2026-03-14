@@ -1,0 +1,9 @@
+[project]
+name = "us-airports-streamlit"
+version = "0.1.0"
+description = "Add your description here"
+requires-python = ">=3.13"
+dependencies = [
+    "streamlit>=1.55.0",
+    "vega-datasets>=0.9.0",
+]
